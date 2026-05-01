@@ -39,3 +39,11 @@ In addition to HTML, CSS, and JavaScript, I have also worked on various projects
 <img src="https://img.shields.io/badge/Windows-000000?style=for-the-badge&logo=windows&logoColor=0078D6" height="52"/>
 <img src="https://img.shields.io/badge/Linux-000000?style=for-the-badge&logo=debian&logoColor=red" height="52"/>
 <img src="https://img.shields.io/badge/Android-000000?style=for-the-badge&logo=android&logoColor=3DDC84" height="52"/>
+
+## Contact Me
+
+- Email: sarzuricarlos60@gmail.com
+
+---
+
+<p align="center"> Thanks for visiting my profile! I'm always open to new opportunities and collaborations. </p>
